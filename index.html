@@ -1,0 +1,221 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>OhMyMart - Belanja Mudah</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- NAVBAR -->
+    <header class="navbar">
+        <div class="logo">OhMy<span>Mart.</span></div>
+
+        <nav>
+            <a href="#">Beranda</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang Kami</a>
+        </nav>
+
+        <button class="cart-btn" onclick="lihatKeranjang()">
+            🛒 Keranjang (<span id="jumlah-cart">0</span>)
+        </button>
+    </header>
+
+    <!-- SEARCH -->
+    <section class="search-area">
+        <input type="text" id="search"
+        placeholder="Cari produk yang kamu inginkan...">
+
+        <button onclick="cariProduk()">Cari</button>
+    </section>
+
+    <!-- HERO BANNER -->
+    <section class="hero">
+        <div class="hero-text">
+            <p class="subtitle">SELAMAT DATANG DI OHMYMART</p>
+
+            <h1>Belanja Mudah,<br>
+            Harga Bersahabat.</h1>
+
+            <p>
+                Temukan berbagai kebutuhanmu dengan
+                mudah, praktis, dan harga terbaik.
+            </p>
+
+            <a href="#produk" class="hero-btn">
+                Belanja Sekarang →
+            </a>
+        </div>
+
+        <div class="hero-icon">🛍️</div>
+    </section>
+
+    <!-- KATEGORI -->
+    <section class="section" id="kategori">
+        <h2>Kategori Pilihan</h2>
+        <p class="section-desc">
+            Temukan produk sesuai kebutuhanmu.
+        </p>
+
+        <div class="category-list">
+            <div class="category-card">🍜<p>Makanan</p></div>
+            <div class="category-card">🥤<p>Minuman</p></div>
+            <div class="category-card">🧴<p>Perawatan</p></div>
+            <div class="category-card">👕<p>Fashion</p></div>
+            <div class="category-card">🎧<p>Elektronik</p></div>
+        </div>
+    </section>
+
+    <!-- PRODUK -->
+    <section class="section" id="produk">
+        <h2>Produk Pilihan</h2>
+        <p class="section-desc">
+            Produk favorit dengan harga bersahabat.
+        </p>
+
+        <div class="product-list">
+
+<div class="product-list" id="daftarProduk">
+    <!-- Produk akan ditampilkan otomatis melalui JavaScript -->
+</div>
+     
+        </div>
+    </section>
+
+<!-- CHECKOUT -->
+<section class="section checkout" id="checkout">
+
+    <h2>Checkout Pesanan</h2>
+    <p class="section-desc">
+        Lengkapi informasi untuk menyelesaikan pesananmu.
+    </p>
+
+    <div class="checkout-container">
+
+        <div class="checkout-form">
+            <h3>Informasi Pembeli</h3>
+
+            <label>Nama Lengkap</label>
+            <input type="text" id="namaPembeli"
+            placeholder="Masukkan nama lengkap">
+
+            <label>Nomor WhatsApp</label>
+            <input type="tel" id="nomorPembeli"
+            placeholder="Contoh: 08123456789">
+
+            <label>Alamat Pengiriman</label>
+            <textarea id="alamatPembeli"
+            placeholder="Masukkan alamat lengkap"></textarea>
+
+            <button onclick="checkoutWhatsApp()">
+                Pesan Sekarang via WhatsApp
+            </button>
+        </div>
+
+        <div class="checkout-summary">
+            <h3>Ringkasan Belanja</h3>
+
+            <div id="ringkasanProduk">
+                <p>Belum ada produk dipilih.</p>
+            </div>
+
+            <div class="total-checkout">
+                <span>Total Belanja</span>
+                <strong id="totalCheckout">Rp0</strong>
+            </div>
+        </div>
+
+    </div>
+</section>
+
+    <!-- TENTANG -->
+<section id="tentang" class="about-section">
+    <div class="about-container">
+
+        <div class="about-content">
+            <span class="about-label">TENTANG KAMI</span>
+
+            <h2>Selamat Datang di <span>OhMyMart</span></h2>
+
+            <p>
+                OhMyMart merupakan platform toko online sederhana
+                yang dirancang untuk memberikan kemudahan kepada
+                pelanggan dalam mencari dan membeli kebutuhan sehari-hari.
+            </p>
+
+            <p>
+                Melalui tampilan yang praktis dan fitur yang mudah
+                digunakan, pelanggan dapat melihat produk, memilih
+                barang, memasukkan produk ke keranjang, serta melakukan
+                pemesanan melalui WhatsApp.
+            </p>
+
+            <div class="about-features">
+                <div>
+                    <h3>Praktis</h3>
+                    <p>Belanja lebih mudah dan sederhana.</p>
+                </div>
+
+                <div>
+                    <h3>Terjangkau</h3>
+                    <p>Menyediakan kebutuhan sehari-hari.</p>
+                </div>
+
+                <div>
+                    <h3>Mudah</h3>
+                    <p>Pemesanan melalui WhatsApp.</p>
+                </div>
+            </div>
+        </div>
+
+        <div class="about-visual">
+            <div class="about-icon">🛒</div>
+            <h3>OhMyMart.</h3>
+            <p>Belanja Mudah, Kebutuhan Terpenuhi!</p>
+        </div>
+
+    </div>
+</section>
+ 
+<!-- FOOTER -->
+<footer class="footer">
+    <div class="footer-container">
+
+        <div class="footer-brand">
+            <h2>OhMyMart<span>.</span></h2>
+            <p>
+                Belanja mudah, harga bersahabat.
+                Temukan berbagai kebutuhan sehari-hari
+                hanya di OhMyMart.
+            </p>
+        </div>
+
+        <div class="footer-links">
+            <h3>Navigasi</h3>
+            <a href="#beranda">Beranda</a>
+            <a href="#kategori">Kategori</a>
+            <a href="#produk">Produk</a>
+            <a href="#tentang">Tentang Kami</a>
+        </div>
+
+        <div class="footer-contact">
+            <h3>Hubungi Kami</h3>
+            <p>WhatsApp: 0815-8497-2124</p>
+            <p>Jam Operasional: 08.00 - 21.00</p>
+        </div>
+
+    </div>
+
+    <div class="footer-bottom">
+        <p>© 2026 OhMyMart. All Rights Reserved.</p>
+        <p>Belanja Mudah, Kebutuhan Terpenuhi!</p>
+    </div>
+</footer>
+
+    <script src="script.js"></script>
+</body>
+</html>

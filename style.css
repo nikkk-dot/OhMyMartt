@@ -1,0 +1,635 @@
+
+/* RESET */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f7f9f7;
+    color: #183b2b;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 22px 7%;
+    background: #123b2a;
+    color: white;
+    flex-wrap: wrap;
+    gap: 15px;
+}
+
+.logo {
+    font-size: 27px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: #a3e635;
+}
+
+nav {
+    display: flex;
+    gap: 28px;
+    flex-wrap: wrap;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 14px;
+}
+
+nav a:hover {
+    color: #a3e635;
+}
+
+.cart-btn {
+    background: #a3e635;
+    color: #183b2b;
+    border: none;
+    padding: 12px 18px;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+/* SEARCH */
+.search-area {
+    display: flex;
+    justify-content: center;
+    padding: 25px 7%;
+    gap: 10px;
+}
+
+.search-area input {
+    width: 65%;
+    padding: 14px;
+    border: 1px solid #ddd;
+    border-radius: 8px;
+    outline: none;
+}
+
+.search-area button {
+    background: #183b2b;
+    color: white;
+    border: none;
+    padding: 14px 25px;
+    border-radius: 8px;
+    cursor: pointer;
+}
+
+/* HERO */
+.hero {
+    margin: 15px 7%;
+    padding: 65px 7%;
+    background: #e5f4d6;
+    border-radius: 18px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.subtitle {
+    color: #54852d;
+    font-weight: bold;
+    font-size: 13px;
+    margin-bottom: 15px;
+}
+
+.hero h1 {
+    font-size: 43px;
+    line-height: 1.2;
+    margin-bottom: 18px;
+}
+
+.hero-text > p:not(.subtitle) {
+    color: #647067;
+    line-height: 1.7;
+    max-width: 450px;
+}
+
+.hero-btn {
+    display: inline-block;
+    margin-top: 25px;
+    padding: 14px 23px;
+    background: #183b2b;
+    color: white;
+    text-decoration: none;
+    border-radius: 8px;
+}
+
+.hero-icon {
+    font-size: 115px;
+}
+
+/* SECTION */
+.section {
+    padding: 55px 7%;
+}
+
+.section h2 {
+    font-size: 27px;
+    margin-bottom: 10px;
+}
+
+.section-desc {
+    color: #888;
+    margin-bottom: 28px;
+}
+
+/* KATEGORI */
+.category-list {
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 18px;
+}
+
+.category-card {
+    background: white;
+    padding: 28px 10px;
+    text-align: center;
+    border-radius: 12px;
+    font-size: 35px;
+    box-shadow: 0 3px 12px #00000008;
+}
+
+.category-card p {
+    font-size: 14px;
+    margin-top: 12px;
+    font-weight: bold;
+}
+
+/* PRODUK - SATU ATURAN UTAMA */
+.product-list {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(210px, 1fr));
+    gap: 20px;
+    width: 100%;
+}
+
+.product-card {
+    background: white;
+    border: 1px solid #e5e7eb;
+    border-radius: 16px;
+    padding: 16px;
+    min-width: 0;
+    display: flex;
+    flex-direction: column;
+    box-shadow: 0 3px 15px #0000000a;
+    transition: 0.3s ease;
+}
+
+.product-card:hover {
+    transform: translateY(-4px);
+    border-color: #bbf7d0;
+    box-shadow: 0 8px 20px #00000012;
+}
+
+.product-image {
+    width: 100%;
+    height: 150px;
+    background: #eef5e9;
+    border-radius: 12px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    margin-bottom: 15px;
+    overflow: hidden;
+    flex-shrink: 0;
+}
+
+.product-image img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+.product-card h3 {
+    font-size: 16px;
+    line-height: 1.5;
+    color: #1f2937;
+    margin-bottom: 8px;
+    overflow-wrap: break-word;
+}
+
+.product-card .price {
+    color: #15803d;
+    font-size: 17px;
+    font-weight: bold;
+    margin-bottom: 10px;
+}
+
+.product-card p {
+    margin-bottom: 10px;
+}
+
+.product-card button {
+    width: 100%;
+    margin-top: auto;
+    padding: 11px;
+    background: #16a34a;
+    color: white;
+    border: none;
+    border-radius: 9px;
+    cursor: pointer;
+    font-weight: 600;
+    font-size: 14px;
+    transition: 0.2s;
+}
+
+.product-card button:hover {
+    background: #15803d;
+}
+
+.product-card button:active {
+    transform: scale(0.98);
+}
+
+.product-card button:disabled {
+    background: #9ca3af;
+    cursor: not-allowed;
+    transform: none;
+}
+
+/* TENTANG LAMA */
+.about {
+    background: #eaf3e5;
+    text-align: center;
+}
+
+.about p {
+    max-width: 700px;
+    margin: 15px auto;
+    color: #66736a;
+    line-height: 1.8;
+}
+
+/* ABOUT OHMYMART */
+.about-section {
+    padding: 75px 7%;
+    background: #f0fdf4;
+}
+
+.about-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 1.5fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.about-label {
+    color: #16a34a;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: 13px;
+}
+
+.about-content h2 {
+    font-size: 34px;
+    color: #1f2937;
+    margin: 15px 0;
+}
+
+.about-content h2 span {
+    color: #16a34a;
+}
+
+.about-content > p {
+    color: #64748b;
+    line-height: 1.8;
+    margin-bottom: 15px;
+}
+
+.about-features {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 15px;
+    margin-top: 30px;
+}
+
+.about-features h3 {
+    color: #15803d;
+    font-size: 16px;
+}
+
+.about-features p {
+    color: #64748b;
+    font-size: 13px;
+    line-height: 1.6;
+}
+
+.about-visual {
+    background: white;
+    border-radius: 22px;
+    padding: 45px 20px;
+    text-align: center;
+    box-shadow: 0 10px 30px rgba(0,0,0,0.06);
+}
+
+.about-icon {
+    font-size: 85px;
+    margin-bottom: 15px;
+}
+
+.about-visual h3 {
+    color: #15803d;
+    font-size: 27px;
+}
+
+.about-visual p {
+    color: #64748b;
+    margin-top: 10px;
+}
+
+/* FOOTER */
+.footer {
+    background: #14532d;
+    color: white;
+    padding: 50px 7% 20px;
+}
+
+.footer-container {
+    max-width: 1200px;
+    margin: auto;
+    display: grid;
+    grid-template-columns: 2fr 1fr 1.5fr;
+    gap: 40px;
+}
+
+.footer-brand h2 {
+    font-size: 28px;
+    margin-bottom: 15px;
+}
+
+.footer-brand h2 span {
+    color: #86efac;
+}
+
+.footer-brand p,
+.footer-contact p {
+    color: #dcfce7;
+    line-height: 1.8;
+    font-size: 14px;
+}
+
+.footer-links h3,
+.footer-contact h3 {
+    margin-bottom: 18px;
+    font-size: 17px;
+}
+
+.footer-links a {
+    display: block;
+    color: #dcfce7;
+    text-decoration: none;
+    margin-bottom: 12px;
+    font-size: 14px;
+    transition: 0.3s;
+}
+
+.footer-links a:hover {
+    color: #86efac;
+    padding-left: 5px;
+}
+
+.footer-bottom {
+    max-width: 1200px;
+    margin: 35px auto 0;
+    padding-top: 20px;
+    border-top: 1px solid rgba(255,255,255,0.2);
+    display: flex;
+    justify-content: space-between;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.footer-bottom p {
+    color: #bbf7d0;
+    font-size: 13px;
+}
+
+/* CHECKOUT */
+.checkout {
+    background: #f0f5ed;
+}
+
+.checkout-container {
+    display: grid;
+    grid-template-columns: 1.2fr 0.8fr;
+    gap: 25px;
+    align-items: start;
+}
+
+.checkout-form,
+.checkout-summary {
+    background: white;
+    padding: 25px;
+    border-radius: 14px;
+    box-shadow: 0 3px 15px #00000008;
+}
+
+.checkout-form h3,
+.checkout-summary h3 {
+    margin-bottom: 20px;
+}
+
+.checkout-form label {
+    display: block;
+    margin: 15px 0 8px;
+    font-size: 14px;
+    font-weight: bold;
+}
+
+.checkout-form input,
+.checkout-form textarea {
+    width: 100%;
+    padding: 13px;
+    border: 1px solid #ddd;
+    border-radius: 7px;
+    font-family: Arial, sans-serif;
+}
+
+.checkout-form textarea {
+    min-height: 100px;
+    resize: vertical;
+}
+
+.checkout-form button {
+    width: 100%;
+    padding: 14px;
+    margin-top: 20px;
+    background: #183b2b;
+    color: white;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.checkout-form button:hover {
+    background: #315d40;
+}
+
+.checkout-item {
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    padding: 12px 0;
+    border-bottom: 1px solid #eee;
+    font-size: 14px;
+}
+
+.total-checkout {
+    display: flex;
+    justify-content: space-between;
+    margin-top: 22px;
+    padding-top: 15px;
+    border-top: 2px solid #eee;
+    font-size: 17px;
+}
+
+.total-checkout strong {
+    color: #4b8b26;
+}
+
+/* RESPONSIVE TABLET */
+@media (max-width: 900px) {
+    .category-list {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .checkout-container {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+/* RESPONSIVE HP */
+@media (max-width: 600px) {
+    .navbar {
+        padding: 18px 5%;
+    }
+
+    nav {
+        width: 100%;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 13px;
+    }
+
+    .search-area {
+        padding: 20px 5%;
+    }
+
+    .search-area input {
+        width: 100%;
+        min-width: 0;
+    }
+
+    .search-area button {
+        padding: 12px 15px;
+    }
+
+    .hero {
+        margin: 15px 5%;
+        padding: 35px 25px;
+    }
+
+    .hero h1 {
+        font-size: 30px;
+    }
+
+    .hero-icon {
+        display: none;
+    }
+
+    .section {
+        padding: 40px 5%;
+    }
+
+    .category-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+    .product-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 12px;
+    }
+
+    .product-card {
+        padding: 12px;
+    }
+
+    .product-image {
+        height: 120px;
+    }
+
+    .product-card h3 {
+        font-size: 14px;
+    }
+
+    .product-card .price {
+        font-size: 14px;
+    }
+
+    .product-card button {
+        font-size: 12px;
+        padding: 9px 5px;
+    }
+
+    .about-section {
+        padding: 45px 5%;
+    }
+
+    .about-container {
+        grid-template-columns: 1fr;
+        gap: 25px;
+    }
+
+    .about-content h2 {
+        font-size: 27px;
+    }
+
+    .about-features {
+        grid-template-columns: 1fr;
+    }
+
+    .footer-container {
+        grid-template-columns: 1fr;
+        gap: 30px;
+    }
+
+    .footer-bottom {
+        flex-direction: column;
+        text-align: center;
+    }
+}
+
+/* HP SANGAT KECIL */
+@media (max-width: 360px) {
+    .product-list {
+        grid-template-columns: 1fr;
+    }
+
+    .product-image {
+        height: 145px;
+    }
+}

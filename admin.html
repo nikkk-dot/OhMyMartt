@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - OhMyMart</title>
+    <link rel="stylesheet" href="admin.css">
+</head>
+<body>
+
+<div class="dashboard">
+
+    <aside class="sidebar">
+        <h2>OhMy<span>Mart.</span></h2>
+        <p>ADMIN PANEL</p>
+
+        <a href="admin.html" class="active">Dashboard</a>
+        <a href="#produk">Manajemen Produk</a>
+        <a href="#pesanan">Daftar Pesanan</a>
+        <a href="index.html">Lihat Toko</a>
+        <a href="#" onclick="logoutAdmin()">Keluar ↗</a>
+    </aside>
+
+    <main class="main-content">
+
+        <header class="topbar">
+            <div>
+                <h1>Dashboard Admin</h1>
+                <p>Selamat datang di pengelolaan OhMyMart!</p>
+            </div>
+            <div class="admin-profile">Administrator</div>
+        </header>
+
+        <section class="stats">
+      
+<div class="stats-container">
+
+    <div class="stat-card">
+        <h3>Total Pendapatan</h3>
+        <p id="pendapatan">Rp0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Pesanan</h3>
+        <p id="totalPesanan">0</p>
+    </div>
+
+    <div class="stat-card">
+        <h3>Total Produk</h3>
+        <p id="totalProduk">0</p>
+    </div>
+
+</div>
+
+        </section>
+
+        <section class="content-section" id="produk">
+
+            <h2>Manajemen Produk</h2>
+            <p>Tambah dan kelola produk OhMyMart.</p>
+
+            <div class="form-produk">
+
+                <h3 id="judulForm">Tambah Produk Baru</h3>
+
+                <input type="hidden" id="editId">
+
+                <label>Nama Produk</label>
+                <input type="text" id="namaProduk" placeholder="Nama produk">
+
+                <label>Harga Produk</label>
+                <input type="number" id="hargaProduk" placeholder="Harga produk">
+
+                <label>Stok Produk</label>
+                <input type="number" id="stokProduk" placeholder="Jumlah stok">
+
+                <button onclick="simpanProduk()">Simpan Produk</button>
+                <button onclick="resetFormProduk()">Batal</button>
+
+            </div>
+
+            <div class="table-container">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>Nama Produk</th>
+                            <th>Harga</th>
+                            <th>Stok</th>
+                            <th>Aksi</th>
+                        </tr>
+                    </thead>
+                    <tbody id="daftarProdukAdmin"></tbody>
+                </table>
+            </div>
+
+        </section>
+
+        <section class="content-section" id="pesanan">
+
+            <h2>Daftar Pesanan</h2>
+
+            <div class="table-container">
+                <table>              
+<thead>
+    <tr>
+        <th>Nama Pembeli</th>
+        <th>Nomor HP</th>
+        <th>Alamat</th>
+        <th>Produk</th>
+        <th>Total</th>
+        <th>Tanggal</th>
+        <th>Status</th>
+    </tr>
+</thead>
+<tbody id="daftarPesanan"></tbody>
+
+                </table>
+            </div>
+
+        </section>
+
+    </main>
+
+</div>
+
+<script src="admin.js"></script>
+
+</body>
+</html>

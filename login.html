@@ -1,0 +1,47 @@
+
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login Admin - OhMyMart</title>
+    <link rel="stylesheet" href="login.css">
+</head>
+<body>
+
+    <div class="login-container">
+
+        <div class="login-logo">
+            OhMy<span>Mart.</span>
+        </div>
+
+        <p class="login-subtitle">ADMINISTRATOR PANEL</p>
+
+        <h2>Selamat Datang!</h2>
+        <p class="description">
+            Silakan login untuk mengelola toko.
+        </p>
+
+        <form id="loginForm">
+
+            <label>Username</label>
+            <input type="text" id="username"
+                placeholder="Masukkan username" required>
+
+            <label>Password</label>
+            <input type="password" id="password"
+                placeholder="Masukkan password" required>
+
+            <p id="pesanError"></p>
+
+            <button type="submit">Login Sekarang</button>
+
+        </form>
+
+        <a href="index.html">← Kembali ke toko</a>
+
+    </div>
+
+    <script src="login.js"></script>
+</body>
+</html>
